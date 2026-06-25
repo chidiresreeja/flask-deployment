@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About - Flask Deployment App</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <div class="page-shell">
+    <header class="hero hero-small">
+      <div>
+        <h1>About This App</h1>
+        <p>A clean Flask app built for fast deployment to Azure App Services.</p>
+      </div>
+    </header>
+    <main class="content-card">
+      <section>
+        <h2>About</h2>
+        <p>This minimal site includes two routes and a responsive UI.
+          It is configured for Azure with Gunicorn, `Procfile`, and `runtime.txt`.</p>
+        <a class="button" href="/">Back home</a>
+      </section>
+      <section class="info-list">
+        <div>
+          <h3>Simple deployment</h3>
+          <p>Just push to Azure App Service, and App Service will use Gunicorn to start the app.</p>
+        </div>
+        <div>
+          <h3>Modern design</h3>
+          <p>Responsive layout and a minimal clean interface for easy customization.</p>
+        </div>
+      </section>
+    </main>
+    <footer class="footer">
+      <p>Deploying this app is fast and reliable on Azure App Services.</p>
+    </footer>
+  </div>
+</body>
+</html>
